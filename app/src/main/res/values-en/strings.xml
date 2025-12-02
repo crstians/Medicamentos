@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">Medicine Control</string>
+
+    <string name="titulo_lista">My Medicines</string>
+    <string name="btn_adicionar">Add Medicine</string>
+    <string name="msg_lista_vazia">No medicines registered.</string>
+    <string name="btn_tomar">Take</string>
+    <string name="status_pendente">Pending</string>
+    <string name="status_tomado">Taken</string>
+
+    <string name="titulo_cadastro">New Medicine</string>
+    <string name="titulo_edicao">Edit Medicine</string>
+    <string name="hint_nome">Medicine Name (e.g. Aspirin)</string>
+    <string name="hint_descricao">Description or Dosage</string>
+    <string name="hint_horario">Time (e.g. 08:00)</string>
+    <string name="hint_cep">Pharmacy ZIP Code (Auto Search)</string>
+    <string name="lbl_endereco_farmacia">Pharmacy Address:</string>
+    <string name="btn_salvar">Save</string>
+    <string name="btn_buscar_cep">Search ZIP</string>
+
+    <string name="msg_sucesso_cadastro">Medicine saved successfully!</string>
+    <string name="msg_erro_cadastro">Please fill in all fields.</string>
+    <string name="msg_sucesso_exclusao">Medicine deleted.</string>
+    <string name="msg_erro_cep">ZIP Code not found or network error.</string>
+    <string name="msg_buscando">Searching...</string>
+    <string name="notificacao_titulo">Medicine Time!</string>
+    <string name="notificacao_texto">It is time to take your %1$s</string>
+</resources>

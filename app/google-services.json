@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "323661122184",
+    "project_id": "medicamentos-e1207",
+    "storage_bucket": "medicamentos-e1207.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:323661122184:android:36fae6cee9c2e678336d3d",
+        "android_client_info": {
+          "package_name": "com.example.medicamentos"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDBqMaX-PbPkNhZ08ESiJJeKAPLDszjQT4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

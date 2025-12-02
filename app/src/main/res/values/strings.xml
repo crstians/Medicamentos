@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">Controle de Medicamentos</string>
+
+    <string name="titulo_lista">Meus Medicamentos</string>
+    <string name="btn_adicionar">Adicionar Medicamento</string>
+    <string name="msg_lista_vazia">Nenhum medicamento cadastrado.</string>
+    <string name="btn_tomar">Tomar</string>
+    <string name="status_pendente">Pendente</string>
+    <string name="status_tomado">Tomado</string>
+
+    <string name="titulo_cadastro">Novo Medicamento</string>
+    <string name="titulo_edicao">Editar Medicamento</string>
+    <string name="hint_nome">Nome do medicamento (ex: Melhoral)</string>
+    <string name="hint_descricao">Descrição ou Dosagem</string>
+    <string name="hint_horario">Horário (ex: 08:00)</string>
+    <string name="hint_cep">CEP da Farmácia (Busca Automática)</string>
+    <string name="lbl_endereco_farmacia">Endereço da Farmácia:</string>
+    <string name="btn_salvar">Salvar</string>
+    <string name="btn_buscar_cep">Buscar CEP</string>
+
+    <string name="msg_sucesso_cadastro">Medicamento salvo com sucesso!</string>
+    <string name="msg_erro_cadastro">Preencha todos os campos.</string>
+    <string name="msg_sucesso_exclusao">Medicamento excluído.</string>
+    <string name="msg_erro_cep">CEP não encontrado ou erro na rede.</string>
+    <string name="msg_buscando">Buscando...</string>
+    <string name="notificacao_titulo">Hora do Remédio!</string>
+    <string name="notificacao_texto">Está na hora de tomar o seu %1$s</string>
+</resources>
